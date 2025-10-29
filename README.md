@@ -147,7 +147,7 @@ vibe-commerce/
 
 ## 🎨 Screenshots
 
-[Add screenshots here of:]
+[In folder]
 - Products page
 - Cart sidebar
 - Checkout modal
